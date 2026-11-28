@@ -24,7 +24,6 @@ pre: " <b> 4.1. </b> "
 - Meet and network with the FCAJ community in Ho Chi Minh City.
 
 ### Speakers
-- Keynote speakers of the main event in Hanoi (per the AWS event page):
 - Dr. Werner Vogels - CTO, Amazon.com
 - Eric Yeo - Country General Manager Malaysia, Vietnam, Indochina, AWS
 - Mai Le - Director of Product Management, Katalon

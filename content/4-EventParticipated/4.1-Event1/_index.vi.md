@@ -24,7 +24,6 @@ pre: " <b> 4.1. </b> "
 - Gặp gỡ và kết nối với cộng đồng FCAJ tại TP.HCM.
 
 ### Diễn giả
-- Các diễn giả keynote của sự kiện chính tại Hà Nội (theo trang sự kiện của AWS):
 - Dr. Werner Vogels - CTO, Amazon.com
 - Eric Yeo - Tổng Giám đốc quốc gia Malaysia, Việt Nam, Đông Dương, AWS
 - Mai Le - Giám đốc Quản lý sản phẩm, Katalon
